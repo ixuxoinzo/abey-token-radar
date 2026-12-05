@@ -15,7 +15,53 @@ instead of inventing numbers.
 > the token is safe. Always read the risk findings (see
 > [Limitations](#limitations)).
 
-## What it does
+## Node.js app (the live website)
+
+The website is a Node.js server (zero dependencies, Node 18+) that
+renders CoinGecko-style market-data pages from **live** subgraph + RPC
+data on every request (60-second in-memory cache). No static HTML is
+the product anymore — `index.html`, `tokens/` and `analytics/` in this
+repo are the old static build, kept for reference only.
+
+```bash
+npm install   # no dependencies — verifies package.json only
+npm start     # serves http://localhost:3000 (override with PORT=8080)
+npm test      # scoring port check (JS == Python) + live smoke test
+```
+
+Routes: `/` (Overview) · `/tokens` (ranked pairs + breakdowns) ·
+`/analytics` (TVL/volume/concentration/risk) · `/api/scan` (raw scan
+JSON) · `/health`.
+
+How it works: `server.js` serves the pages; `lib/scan.js` runs the full
+scan (subgraph + on-chain verification + scoring + risk, ported from
+`src/`); `lib/views.js` renders the pages; `public/style.css` is the
+light CoinGecko-style theme. If a live scan fails, the server keeps
+serving the last good scan (or the bundled fallback scan) and says so
+on the page — it never invents numbers.
+
+### Deploying (hosting is the only missing piece)
+
+The app is a standard Node server — no build step, no database, no
+secrets. Any of these works; pick one and set the start command to
+`npm start` (the host provides `PORT`):
+
+- **Render** — New Web Service → connect this repo → Runtime Node →
+  Start Command `npm start` (free tier sleeps when idle; first load
+  after sleep takes ~10s while the scan runs).
+- **Railway** — New Project → deploy from GitHub → it detects Node
+  and runs `npm start`; `PORT` is provided automatically.
+- **Vercel** — needs a tiny adapter (Vercel serves serverless
+  functions, not a long-running `http` server): either wrap
+  `server.js` in `api/index.js`, or deploy the static export instead.
+  Prefer Render/Railway for zero changes.
+- **Fly.io / VPS** — `npm start` behind any reverse proxy; set
+  `PORT` and keep the process alive with systemd/pm2.
+
+## Python CLI (scan tooling)
+
+The Python code in `src/` is the original scanner the Node server was
+ported from, and still works standalone:
 
 | Command | What it does |
 |---|---|
