@@ -29,12 +29,12 @@ instead of inventing numbers.
 | Fact | Value | How verified |
 |---|---|---|
 | Chain | ABEYCHAIN mainnet, chain ID 179 (0xb3) | `eth_chainId` + `net_version` on `https://rpc.abeychain.com` |
-| Current block | ~35,306,975 | `eth_blockNumber` |
+| Current block | ~35,313,598 | `eth_blockNumber` |
 | XSwap factory | `0x3c59d77536B00e753c81A710b395ba581Bc953e9` | `eth_getCode` returns a contract; `allPairsLength()` == 9; `allPairs(0..8)` matches the subgraph pair set exactly |
 | XSwap subgraph | `graph.abeychain.com/subgraphs/name/xswapv20` | live GraphQL: factory `pairCount` 9, TVL, pairs, tokens |
-| TVL / volume 24h | ~$192k / ~$3.9k | subgraph `uniswapFactories` + `uniswapDayDatas` |
+| TVL / volume 24h | ~$192k / ~$2.0k | subgraph `uniswapFactories` + `uniswapDayDatas` |
 | Pairs / tokens | 9 / 9 | subgraph + on-chain enumeration agree |
-| Top pair | WABEY/USDA, ~$105k liquidity, score 78 (B) | live scan |
+| Top pair | WABEY/USDA, ~$105k liquidity, score 76 (B) | live scan |
 | WABEY (wrapped ABEY) | `0x820db320777A35f3b3FfF4Fc5B83aC36FD75A625` | XSwap app bundle + on-chain |
 | XSwap router | **NOT FOUND** | see below |
 

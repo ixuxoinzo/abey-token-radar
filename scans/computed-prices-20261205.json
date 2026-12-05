@@ -1,0 +1,72 @@
+{
+  "VOXL/WABEY": {
+    "pair_address": "0xaab94c5e6c856f0d6cb08712ab27b2f37bad0bfa",
+    "token0": "0x820db320777a35f3b3fff4fc5b83ac36fd75a625",
+    "token1": "0xb8a698729ad7c5a302e9926e3e0b55febe95e9fa",
+    "base_reserve_units": 64941325.9856491,
+    "quote_reserve_units": 45892.031761852144,
+    "quote_price_usd": 0.03751997945157776,
+    "price_usd": 2.6514212060843187e-05,
+    "market_cap_usd": 2651.297445259608,
+    "total_supply_units": 99995332.28351548,
+    "liquidity_subgraph_usd": 3451.5692550475396,
+    "liquidity_reserve_sum_usd": 3443.7361773916928,
+    "sanity_ratio_subgraph_vs_reserve_sum": 1.0022745870334875
+  },
+  "NOS/USDA": {
+    "pair_address": "0xef04088e2ae1b9ef26ba895f3ec0a8f81d88beac",
+    "token0": "0x281726f2a3c90982f409794bf167baeccbe1372e",
+    "token1": "0x8191ddf513efa5817d637ec53327e60e75d022e4",
+    "base_reserve_units": 57044586.1054044,
+    "quote_reserve_units": 1223.3138275776412,
+    "quote_price_usd": 1.0,
+    "price_usd": 2.144487165385436e-05,
+    "market_cap_usd": 4503.423047309416,
+    "total_supply_units": 210000000.0,
+    "liquidity_subgraph_usd": 2446.6276551552824,
+    "liquidity_reserve_sum_usd": 2446.6276551552824,
+    "sanity_ratio_subgraph_vs_reserve_sum": 1.0
+  },
+  "st/WABEY": {
+    "pair_address": "0xf37aa2ed2f2f8fe42e467bc6e9bcb7ec400ce466",
+    "token0": "0x820db320777a35f3b3fff4fc5b83ac36fd75a625",
+    "token1": "0x8e3bd5935cd84b1f3d79fa24d0f2ab27a6f87935",
+    "base_reserve_units": 463.39702536206045,
+    "quote_reserve_units": 0.47272566635332736,
+    "quote_price_usd": 0.03751997945157776,
+    "price_usd": 3.8275293791435714e-05,
+    "market_cap_usd": 0.38275293791435716,
+    "total_supply_units": 10000.0,
+    "liquidity_subgraph_usd": 0.2365298740481666,
+    "liquidity_reserve_sum_usd": 0.0354733145756205,
+    "sanity_ratio_subgraph_vs_reserve_sum": 6.667825571922305
+  },
+  "ITW/USDA": {
+    "pair_address": "0x765542bfe1a1ad02abcefebf22814e93c5fb4fb8",
+    "token0": "0x64f7e4b5b48654c45476adbc7800a78d3f577c8d",
+    "token1": "0x8191ddf513efa5817d637ec53327e60e75d022e4",
+    "base_reserve_units": 0.3509414783092554,
+    "quote_reserve_units": 0.03358300346276527,
+    "quote_price_usd": 1.0,
+    "price_usd": 0.09569402746167091,
+    "market_cap_usd": 1859128.0408776205,
+    "total_supply_units": 19427837.767850995,
+    "liquidity_subgraph_usd": 0.03358300346276527,
+    "liquidity_reserve_sum_usd": 0.06716600692553054,
+    "sanity_ratio_subgraph_vs_reserve_sum": 0.5
+  },
+  "XT/WABEY": {
+    "pair_address": "0xd5862461748654b71df89d13cf83c564e29cb296",
+    "token0": "0x5ab4495355297293389091835551a6ce6d575a61",
+    "token1": "0x820db320777a35f3b3fff4fc5b83ac36fd75a625",
+    "base_reserve_units": 53842722.813869335,
+    "quote_reserve_units": 28.432767720622582,
+    "quote_price_usd": 0.03751997945157776,
+    "price_usd": 1.9813204178345284e-08,
+    "market_cap_usd": 13.68263704890468,
+    "total_supply_units": 690581741.6376817,
+    "liquidity_subgraph_usd": 2.09000108231379,
+    "liquidity_reserve_sum_usd": 2.1335937212584857,
+    "sanity_ratio_subgraph_vs_reserve_sum": 0.9795684443057965
+  }
+}

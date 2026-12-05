@@ -1,0 +1,1242 @@
+{
+  "generated_at_utc": "2026-12-05T06:38:44Z",
+  "chain": "abey",
+  "chain_id": 179,
+  "block_number": 35313598,
+  "dex": "xswap",
+  "factory": "0x3c59d77536B00e753c81A710b395ba581Bc953e9",
+  "factory_pairs_onchain": 9,
+  "factory_pairs_subgraph": 9,
+  "onchain_subgraph_pair_set_match": true,
+  "stats": {
+    "tvl_usd": 191643.69536305522,
+    "volume_24h_usd": 1957.88632795369,
+    "volume_24h_prev_usd": 4546.624420812048,
+    "total_volume_usd": 2329397.147329605,
+    "pair_count": 9,
+    "token_count": 9,
+    "tx_count_all_time": "72171"
+  },
+  "top_tokens": [
+    {
+      "symbol": "USDA",
+      "address": "0x8191ddf513efa5817d637ec53327e60e75d022e4",
+      "name": "USDA",
+      "trade_volume_usd": 2313382.033036739,
+      "tx_count": "62396",
+      "price_usd": 1.0,
+      "price_change_24h_pct": 0.0
+    },
+    {
+      "symbol": "WABEY",
+      "address": "0x820db320777a35f3b3fff4fc5b83ac36fd75a625",
+      "name": "Wrapped Abey",
+      "trade_volume_usd": 2083037.6083491577,
+      "tx_count": "49593",
+      "price_usd": 0.03751997945157776,
+      "price_change_24h_pct": 0.9057588142174565
+    },
+    {
+      "symbol": "ITW",
+      "address": "0xf790b616b06ca664d8a6a91d3d1da6dbea0265ed",
+      "name": "ITW",
+      "trade_volume_usd": 237370.44000770262,
+      "tx_count": "17573",
+      "price_usd": 0.26432230681598395,
+      "price_change_24h_pct": -1.943846775924923
+    },
+    {
+      "symbol": "VOXL",
+      "address": "0xb8a698729ad7c5a302e9926e3e0b55febe95e9fa",
+      "name": "VoxelWars Token",
+      "trade_volume_usd": 16015.114292866281,
+      "tx_count": "9759",
+      "price_usd": null,
+      "price_change_24h_pct": null
+    },
+    {
+      "symbol": "XT",
+      "address": "0x7dac40b8513774baa9256ef8f62bd79bb4567904",
+      "name": "XT",
+      "trade_volume_usd": 8989.09897274495,
+      "tx_count": "4899",
+      "price_usd": 0.0006376218709965686,
+      "price_change_24h_pct": 1.1518406152151495
+    }
+  ],
+  "pairs": [
+    {
+      "score": 76.0,
+      "grade": "B",
+      "breakdown": {
+        "liquidity": {
+          "points": 25.0,
+          "max": 25,
+          "reason": "104,666 >= 100,000 -> 25 pts"
+        },
+        "volume24h": {
+          "points": 13,
+          "max": 20,
+          "reason": "1,958 >= 1,000 -> 13 pts"
+        },
+        "momentum": {
+          "points": 11.0,
+          "max": 15,
+          "reason": "h24 +0.9% flat/stable -> 11 pts"
+        },
+        "activity": {
+          "points": 9,
+          "max": 15,
+          "reason": "36 >= 20 -> 9 pts"
+        },
+        "age": {
+          "points": 9,
+          "max": 10,
+          "reason": "pair age 341d -> 9 pts"
+        },
+        "market_cap": {
+          "points": 9.0,
+          "max": 15,
+          "reason": "mcap $54,080 (small-cap, early) -> 9 pts"
+        }
+      },
+      "risk_flags": [],
+      "pair_address": "0xb67019688de7fe7d3b14f868b6b50ef09c2c93bc",
+      "dex": "xswap",
+      "chain": "abey",
+      "symbol": "WABEY/USDA",
+      "base_symbol": "WABEY",
+      "base_address": "0x820db320777a35f3b3fff4fc5b83ac36fd75a625",
+      "price_usd": 0.03751997945157776,
+      "liquidity_usd": 104665.81896612333,
+      "volume24h_usd": 1957.88632795369,
+      "market_cap_usd": 54080.34744535109,
+      "fdv_usd": 54080.34744535109,
+      "price_change_24h_pct": 0.9057588142174565,
+      "url": "https://info.xswap.com/pair/0xb67019688de7fe7d3b14f868b6b50ef09c2c93bc",
+      "pair_created_at": "1766973769",
+      "txns_24h": 36.0,
+      "volume_all_time_usd": 2067022.4940562916,
+      "tx_count_all_time": "39818",
+      "risk": {
+        "token": {
+          "token": "0x820db320777a35f3b3fff4fc5b83ac36fd75a625",
+          "symbol": "WABEY",
+          "name": "Wrapped Abey",
+          "decimals": 18,
+          "total_supply": 1441374655205919880878188,
+          "owner": null,
+          "risk_selectors": [],
+          "findings": [
+            {
+              "code": "OWNER_UNKNOWN_OR_RENOUNCED",
+              "severity": "info",
+              "detail": "owner() call reverted or returned the zero address \u2014 no active owner detected"
+            }
+          ]
+        },
+        "pair": {
+          "pair": "0xb67019688de7fe7d3b14f868b6b50ef09c2c93bc",
+          "reserve0": 52332909483061665900620,
+          "reserve1": 1394801123241580051337560,
+          "lp_total_supply": 247016350401859918881829,
+          "lp_dead_balance": 0,
+          "lp_burned_pct": 0.0,
+          "sell_quote": {
+            "amount_out": 99510421604074254676,
+            "price_impact_pct": 0.48957839592573826,
+            "reason": null,
+            "sell_usd": 100.0,
+            "amount_in_tokens": 2665.246662223182
+          },
+          "findings": [
+            {
+              "code": "LP_NOT_BURNED",
+              "severity": "warn",
+              "detail": "only 0.00% of LP tokens are burned \u2014 LP can be pulled"
+            },
+            {
+              "code": "SELL_QUOTE_OK",
+              "severity": "info",
+              "detail": "selling $100 moves the price 0.5% (quote assumes no transfer tax)"
+            }
+          ]
+        },
+        "findings": [
+          {
+            "code": "OWNER_UNKNOWN_OR_RENOUNCED",
+            "severity": "info",
+            "detail": "owner() call reverted or returned the zero address \u2014 no active owner detected"
+          },
+          {
+            "code": "LP_NOT_BURNED",
+            "severity": "warn",
+            "detail": "only 0.00% of LP tokens are burned \u2014 LP can be pulled"
+          },
+          {
+            "code": "SELL_QUOTE_OK",
+            "severity": "info",
+            "detail": "selling $100 moves the price 0.5% (quote assumes no transfer tax)"
+          }
+        ]
+      }
+    },
+    {
+      "score": 57.0,
+      "grade": "C",
+      "breakdown": {
+        "liquidity": {
+          "points": 16,
+          "max": 25,
+          "reason": "39,236 >= 25,000 -> 16 pts"
+        },
+        "volume24h": {
+          "points": 0.0,
+          "max": 20,
+          "reason": "0 below lowest tier -> 0 pts"
+        },
+        "momentum": {
+          "points": 11.0,
+          "max": 15,
+          "reason": "h24 -1.9% flat/stable -> 11 pts"
+        },
+        "activity": {
+          "points": 6,
+          "max": 15,
+          "reason": "15 >= 5 -> 6 pts"
+        },
+        "age": {
+          "points": 9,
+          "max": 10,
+          "reason": "pair age 311d -> 9 pts"
+        },
+        "market_cap": {
+          "points": 15.0,
+          "max": 15,
+          "reason": "mcap $1,189,450 (sweet spot $100k\u2013$10M) -> 15 pts"
+        }
+      },
+      "risk_flags": [
+        "ZERO_VOLUME_24H (no trades with USD value in the last day)",
+        "DUPLICATE_SYMBOL (another token on XSwap shares the symbol 'ITW' \u2014 verify the contract address)"
+      ],
+      "pair_address": "0x59a7e496e30b35b39f2b4d7eb88c131f15944c8c",
+      "dex": "xswap",
+      "chain": "abey",
+      "symbol": "ITW/USDA",
+      "base_symbol": "ITW",
+      "base_address": "0xf790b616b06ca664d8a6a91d3d1da6dbea0265ed",
+      "price_usd": 0.26432230681598395,
+      "liquidity_usd": 39236.04841598511,
+      "volume24h_usd": 0.0,
+      "market_cap_usd": 1189450.3806719277,
+      "fdv_usd": 1189450.3806719277,
+      "price_change_24h_pct": -1.943846775924923,
+      "url": "https://info.xswap.com/pair/0x59a7e496e30b35b39f2b4d7eb88c131f15944c8c",
+      "pair_created_at": "1769510568",
+      "txns_24h": 15.0,
+      "volume_all_time_usd": 237370.44000770262,
+      "tx_count_all_time": "17571",
+      "risk": {
+        "token": {
+          "token": "0xf790b616b06ca664d8a6a91d3d1da6dbea0265ed",
+          "symbol": "ITW",
+          "name": "ITW",
+          "decimals": 18,
+          "total_supply": 4500000000000000000000000,
+          "owner": "0x926d9de2bb36e287be4864ba886d441e99098c76",
+          "risk_selectors": [
+            "MINTABLE",
+            "PAUSABLE",
+            "UNPAUSABLE"
+          ],
+          "findings": [
+            {
+              "code": "OWNER_NOT_RENOUNCED",
+              "severity": "warn",
+              "detail": "owner() returns 0x926d9de2bb36e287be4864ba886d441e99098c76 \u2014 an owner can still change the contract"
+            },
+            {
+              "code": "MINTABLE",
+              "severity": "warn",
+              "detail": "mint(address,uint256) selector present in bytecode \u2014 supply can grow if the minter is live"
+            },
+            {
+              "code": "PAUSABLE",
+              "severity": "warn",
+              "detail": "pause() selector present in bytecode \u2014 transfers can be halted"
+            }
+          ]
+        },
+        "pair": {
+          "pair": "0x59a7e496e30b35b39f2b4d7eb88c131f15944c8c",
+          "reserve0": 19618024207992557285100,
+          "reserve1": 74220085486959079961488,
+          "lp_total_supply": 36514654592368801428314,
+          "lp_dead_balance": 0,
+          "lp_burned_pct": 0.0,
+          "sell_quote": {
+            "amount_out": 99195880462920221150,
+            "price_impact_pct": 0.8041195370797838,
+            "reason": null,
+            "sell_usd": 100.0,
+            "amount_in_tokens": 378.3259960333883
+          },
+          "findings": [
+            {
+              "code": "LP_NOT_BURNED",
+              "severity": "warn",
+              "detail": "only 0.00% of LP tokens are burned \u2014 LP can be pulled"
+            },
+            {
+              "code": "SELL_QUOTE_OK",
+              "severity": "info",
+              "detail": "selling $100 moves the price 0.8% (quote assumes no transfer tax)"
+            }
+          ]
+        },
+        "findings": [
+          {
+            "code": "OWNER_NOT_RENOUNCED",
+            "severity": "warn",
+            "detail": "owner() returns 0x926d9de2bb36e287be4864ba886d441e99098c76 \u2014 an owner can still change the contract"
+          },
+          {
+            "code": "MINTABLE",
+            "severity": "warn",
+            "detail": "mint(address,uint256) selector present in bytecode \u2014 supply can grow if the minter is live"
+          },
+          {
+            "code": "PAUSABLE",
+            "severity": "warn",
+            "detail": "pause() selector present in bytecode \u2014 transfers can be halted"
+          },
+          {
+            "code": "LP_NOT_BURNED",
+            "severity": "warn",
+            "detail": "only 0.00% of LP tokens are burned \u2014 LP can be pulled"
+          },
+          {
+            "code": "SELL_QUOTE_OK",
+            "severity": "info",
+            "detail": "selling $100 moves the price 0.8% (quote assumes no transfer tax)"
+          }
+        ]
+      }
+    },
+    {
+      "score": 51.0,
+      "grade": "C",
+      "breakdown": {
+        "liquidity": {
+          "points": 16,
+          "max": 25,
+          "reason": "41,876 >= 25,000 -> 16 pts"
+        },
+        "volume24h": {
+          "points": 0.0,
+          "max": 20,
+          "reason": "0 below lowest tier -> 0 pts"
+        },
+        "momentum": {
+          "points": 11.0,
+          "max": 15,
+          "reason": "h24 +1.2% flat/stable -> 11 pts"
+        },
+        "activity": {
+          "points": 6,
+          "max": 15,
+          "reason": "14 >= 5 -> 6 pts"
+        },
+        "age": {
+          "points": 9,
+          "max": 10,
+          "reason": "pair age 311d -> 9 pts"
+        },
+        "market_cap": {
+          "points": 9.0,
+          "max": 15,
+          "reason": "mcap $83,847 (small-cap, early) -> 9 pts"
+        }
+      },
+      "risk_flags": [
+        "ZERO_VOLUME_24H (no trades with USD value in the last day)",
+        "DUPLICATE_SYMBOL (another token on XSwap shares the symbol 'XT' \u2014 verify the contract address)"
+      ],
+      "pair_address": "0xa8e12d7be525cdfb9af01d19febc7cd4e85dd448",
+      "dex": "xswap",
+      "chain": "abey",
+      "symbol": "XT/USDA",
+      "base_symbol": "XT",
+      "base_address": "0x7dac40b8513774baa9256ef8f62bd79bb4567904",
+      "price_usd": 0.0006376218709965686,
+      "liquidity_usd": 41876.353733383505,
+      "volume24h_usd": 0.0,
+      "market_cap_usd": 83847.27603604877,
+      "fdv_usd": 83847.27603604877,
+      "price_change_24h_pct": 1.1518406152151495,
+      "url": "https://info.xswap.com/pair/0xa8e12d7be525cdfb9af01d19febc7cd4e85dd448",
+      "pair_created_at": "1769559744",
+      "txns_24h": 14.0,
+      "volume_all_time_usd": 8989.09897274495,
+      "tx_count_all_time": "4899",
+      "risk": {
+        "token": {
+          "token": "0x7dac40b8513774baa9256ef8f62bd79bb4567904",
+          "symbol": "XT",
+          "name": "XT",
+          "decimals": 18,
+          "total_supply": 131500000000000000000000000,
+          "owner": "0x73a56f58cb7db5bde277c75c8b82d4ba9bb5e82c",
+          "risk_selectors": [
+            "MINTABLE",
+            "PAUSABLE",
+            "UNPAUSABLE"
+          ],
+          "findings": [
+            {
+              "code": "OWNER_NOT_RENOUNCED",
+              "severity": "warn",
+              "detail": "owner() returns 0x73a56f58cb7db5bde277c75c8b82d4ba9bb5e82c \u2014 an owner can still change the contract"
+            },
+            {
+              "code": "MINTABLE",
+              "severity": "warn",
+              "detail": "mint(address,uint256) selector present in bytecode \u2014 supply can grow if the minter is live"
+            },
+            {
+              "code": "PAUSABLE",
+              "severity": "warn",
+              "detail": "pause() selector present in bytecode \u2014 transfers can be halted"
+            }
+          ]
+        },
+        "pair": {
+          "pair": "0xa8e12d7be525cdfb9af01d19febc7cd4e85dd448",
+          "reserve0": 32837921374884002489341893,
+          "reserve1": 20938176866691751116680,
+          "lp_total_supply": 814555093287126895981213,
+          "lp_dead_balance": 0,
+          "lp_burned_pct": 0.0,
+          "sell_quote": {
+            "amount_out": 99227514584148104866,
+            "price_impact_pct": 0.7724854158519201,
+            "reason": null,
+            "sell_usd": 100.0,
+            "amount_in_tokens": 156832.76334876247
+          },
+          "findings": [
+            {
+              "code": "LP_NOT_BURNED",
+              "severity": "warn",
+              "detail": "only 0.00% of LP tokens are burned \u2014 LP can be pulled"
+            },
+            {
+              "code": "SELL_QUOTE_OK",
+              "severity": "info",
+              "detail": "selling $100 moves the price 0.8% (quote assumes no transfer tax)"
+            }
+          ]
+        },
+        "findings": [
+          {
+            "code": "OWNER_NOT_RENOUNCED",
+            "severity": "warn",
+            "detail": "owner() returns 0x73a56f58cb7db5bde277c75c8b82d4ba9bb5e82c \u2014 an owner can still change the contract"
+          },
+          {
+            "code": "MINTABLE",
+            "severity": "warn",
+            "detail": "mint(address,uint256) selector present in bytecode \u2014 supply can grow if the minter is live"
+          },
+          {
+            "code": "PAUSABLE",
+            "severity": "warn",
+            "detail": "pause() selector present in bytecode \u2014 transfers can be halted"
+          },
+          {
+            "code": "LP_NOT_BURNED",
+            "severity": "warn",
+            "detail": "only 0.00% of LP tokens are burned \u2014 LP can be pulled"
+          },
+          {
+            "code": "SELL_QUOTE_OK",
+            "severity": "info",
+            "detail": "selling $100 moves the price 0.8% (quote assumes no transfer tax)"
+          }
+        ]
+      }
+    },
+    {
+      "score": 34.0,
+      "grade": "F",
+      "breakdown": {
+        "liquidity": {
+          "points": 0.0,
+          "max": 25,
+          "reason": "0 below lowest tier -> 0 pts"
+        },
+        "volume24h": {
+          "points": 0.0,
+          "max": 20,
+          "reason": "0 below lowest tier -> 0 pts"
+        },
+        "momentum": {
+          "points": 11.0,
+          "max": 15,
+          "reason": "h24 -1.9% flat/stable -> 11 pts"
+        },
+        "activity": {
+          "points": 0.0,
+          "max": 15,
+          "reason": "0 trades in 24h -> 0 pts"
+        },
+        "age": {
+          "points": 8,
+          "max": 10,
+          "reason": "pair age 160d -> 8 pts"
+        },
+        "market_cap": {
+          "points": 15.0,
+          "max": 15,
+          "reason": "mcap $1,189,450 (sweet spot $100k\u2013$10M) -> 15 pts"
+        }
+      },
+      "risk_flags": [
+        "LOW_LIQUIDITY ($0 < $10k \u2014 easy to move / rug risk)",
+        "ZERO_VOLUME_24H (no trades with USD value in the last day)",
+        "DUPLICATE_SYMBOL (another token on XSwap shares the symbol 'ITW' \u2014 verify the contract address)"
+      ],
+      "pair_address": "0xa9c2aab76ed8f92db5dccab2dac96ff631e33660",
+      "dex": "xswap",
+      "chain": "abey",
+      "symbol": "ITW/WABEY",
+      "base_symbol": "ITW",
+      "base_address": "0xf790b616b06ca664d8a6a91d3d1da6dbea0265ed",
+      "price_usd": 0.26432230681598395,
+      "liquidity_usd": 3.092802280142745e-15,
+      "volume24h_usd": 0.0,
+      "market_cap_usd": 1189450.3806719277,
+      "fdv_usd": 1189450.3806719277,
+      "price_change_24h_pct": -1.943846775924923,
+      "url": "https://info.xswap.com/pair/0xa9c2aab76ed8f92db5dccab2dac96ff631e33660",
+      "pair_created_at": "1782559189",
+      "txns_24h": 0.0,
+      "volume_all_time_usd": 0.0,
+      "tx_count_all_time": "2",
+      "risk": {
+        "token": {
+          "token": "0xf790b616b06ca664d8a6a91d3d1da6dbea0265ed",
+          "symbol": "ITW",
+          "name": "ITW",
+          "decimals": 18,
+          "total_supply": 4500000000000000000000000,
+          "owner": "0x926d9de2bb36e287be4864ba886d441e99098c76",
+          "risk_selectors": [
+            "MINTABLE",
+            "PAUSABLE",
+            "UNPAUSABLE"
+          ],
+          "findings": [
+            {
+              "code": "OWNER_NOT_RENOUNCED",
+              "severity": "warn",
+              "detail": "owner() returns 0x926d9de2bb36e287be4864ba886d441e99098c76 \u2014 an owner can still change the contract"
+            },
+            {
+              "code": "MINTABLE",
+              "severity": "warn",
+              "detail": "mint(address,uint256) selector present in bytecode \u2014 supply can grow if the minter is live"
+            },
+            {
+              "code": "PAUSABLE",
+              "severity": "warn",
+              "detail": "pause() selector present in bytecode \u2014 transfers can be halted"
+            }
+          ]
+        },
+        "pair": {
+          "pair": "0xa9c2aab76ed8f92db5dccab2dac96ff631e33660",
+          "reserve0": 100000,
+          "reserve1": 10,
+          "lp_total_supply": 1000,
+          "lp_dead_balance": 0,
+          "lp_burned_pct": 0.0,
+          "sell_quote": {
+            "amount_out": 99999,
+            "price_impact_pct": 100.0,
+            "reason": null,
+            "sell_usd": 100.0,
+            "amount_in_tokens": 378.3259960333883
+          },
+          "findings": [
+            {
+              "code": "LP_NOT_BURNED",
+              "severity": "warn",
+              "detail": "only 0.00% of LP tokens are burned \u2014 LP can be pulled"
+            },
+            {
+              "code": "SELL_IMPACT_HIGH",
+              "severity": "high",
+              "detail": "selling $100 moves the price 100.0% \u2014 thin exit"
+            }
+          ]
+        },
+        "findings": [
+          {
+            "code": "OWNER_NOT_RENOUNCED",
+            "severity": "warn",
+            "detail": "owner() returns 0x926d9de2bb36e287be4864ba886d441e99098c76 \u2014 an owner can still change the contract"
+          },
+          {
+            "code": "MINTABLE",
+            "severity": "warn",
+            "detail": "mint(address,uint256) selector present in bytecode \u2014 supply can grow if the minter is live"
+          },
+          {
+            "code": "PAUSABLE",
+            "severity": "warn",
+            "detail": "pause() selector present in bytecode \u2014 transfers can be halted"
+          },
+          {
+            "code": "LP_NOT_BURNED",
+            "severity": "warn",
+            "detail": "only 0.00% of LP tokens are burned \u2014 LP can be pulled"
+          },
+          {
+            "code": "SELL_IMPACT_HIGH",
+            "severity": "high",
+            "detail": "selling $100 moves the price 100.0% \u2014 thin exit"
+          }
+        ]
+      }
+    },
+    {
+      "score": 15.0,
+      "grade": "F",
+      "breakdown": {
+        "liquidity": {
+          "points": 6,
+          "max": 25,
+          "reason": "3,452 >= 2,500 -> 6 pts"
+        },
+        "volume24h": {
+          "points": 0.0,
+          "max": 20,
+          "reason": "0 below lowest tier -> 0 pts"
+        },
+        "momentum": {
+          "points": 0.0,
+          "max": 15,
+          "reason": "no price-change data -> 0 pts"
+        },
+        "activity": {
+          "points": 0.0,
+          "max": 15,
+          "reason": "0 trades in 24h -> 0 pts"
+        },
+        "age": {
+          "points": 9,
+          "max": 10,
+          "reason": "pair age 187d -> 9 pts"
+        },
+        "market_cap": {
+          "points": 0.0,
+          "max": 15,
+          "reason": "no marketCap/FDV data -> 0 pts"
+        }
+      },
+      "risk_flags": [
+        "LOW_LIQUIDITY ($3,452 < $10k \u2014 easy to move / rug risk)",
+        "ZERO_VOLUME_24H (no trades with USD value in the last day)"
+      ],
+      "pair_address": "0xaab94c5e6c856f0d6cb08712ab27b2f37bad0bfa",
+      "dex": "xswap",
+      "chain": "abey",
+      "symbol": "VOXL/WABEY",
+      "base_symbol": "VOXL",
+      "base_address": "0xb8a698729ad7c5a302e9926e3e0b55febe95e9fa",
+      "price_usd": null,
+      "liquidity_usd": 3451.5692550475396,
+      "volume24h_usd": 0.0,
+      "market_cap_usd": null,
+      "fdv_usd": null,
+      "price_change_24h_pct": null,
+      "url": "https://info.xswap.com/pair/0xaab94c5e6c856f0d6cb08712ab27b2f37bad0bfa",
+      "pair_created_at": "1780218108",
+      "txns_24h": 0.0,
+      "volume_all_time_usd": 16015.114292866281,
+      "tx_count_all_time": "9759",
+      "risk": {
+        "token": {
+          "token": "0xb8a698729ad7c5a302e9926e3e0b55febe95e9fa",
+          "symbol": "VOXL",
+          "name": "VoxelWars Token",
+          "decimals": 18,
+          "total_supply": 99995332283515477452909169,
+          "owner": null,
+          "risk_selectors": [],
+          "findings": [
+            {
+              "code": "OWNER_UNKNOWN_OR_RENOUNCED",
+              "severity": "info",
+              "detail": "owner() call reverted or returned the zero address \u2014 no active owner detected"
+            }
+          ]
+        },
+        "pair": {
+          "pair": "0xaab94c5e6c856f0d6cb08712ab27b2f37bad0bfa",
+          "reserve0": 45892031761852145253368,
+          "reserve1": 64941325985649104244170319,
+          "lp_total_supply": 1715820770628733352865604,
+          "lp_dead_balance": 0,
+          "lp_burned_pct": 0.0,
+          "sell_quote": null,
+          "findings": [
+            {
+              "code": "LP_NOT_BURNED",
+              "severity": "warn",
+              "detail": "only 0.00% of LP tokens are burned \u2014 LP can be pulled"
+            },
+            {
+              "code": "SELL_QUOTE_SKIPPED",
+              "severity": "info",
+              "detail": "no base price or decimals \u2014 sell quote skipped"
+            }
+          ]
+        },
+        "findings": [
+          {
+            "code": "OWNER_UNKNOWN_OR_RENOUNCED",
+            "severity": "info",
+            "detail": "owner() call reverted or returned the zero address \u2014 no active owner detected"
+          },
+          {
+            "code": "LP_NOT_BURNED",
+            "severity": "warn",
+            "detail": "only 0.00% of LP tokens are burned \u2014 LP can be pulled"
+          },
+          {
+            "code": "SELL_QUOTE_SKIPPED",
+            "severity": "info",
+            "detail": "no base price or decimals \u2014 sell quote skipped"
+          }
+        ]
+      }
+    },
+    {
+      "score": 12.0,
+      "grade": "F",
+      "breakdown": {
+        "liquidity": {
+          "points": 3,
+          "max": 25,
+          "reason": "2,447 >= 500 -> 3 pts"
+        },
+        "volume24h": {
+          "points": 0.0,
+          "max": 20,
+          "reason": "0 below lowest tier -> 0 pts"
+        },
+        "momentum": {
+          "points": 0.0,
+          "max": 15,
+          "reason": "no price-change data -> 0 pts"
+        },
+        "activity": {
+          "points": 0.0,
+          "max": 15,
+          "reason": "0 trades in 24h -> 0 pts"
+        },
+        "age": {
+          "points": 9,
+          "max": 10,
+          "reason": "pair age 311d -> 9 pts"
+        },
+        "market_cap": {
+          "points": 0.0,
+          "max": 15,
+          "reason": "no marketCap/FDV data -> 0 pts"
+        }
+      },
+      "risk_flags": [
+        "LOW_LIQUIDITY ($2,447 < $10k \u2014 easy to move / rug risk)",
+        "ZERO_VOLUME_24H (no trades with USD value in the last day)"
+      ],
+      "pair_address": "0xef04088e2ae1b9ef26ba895f3ec0a8f81d88beac",
+      "dex": "xswap",
+      "chain": "abey",
+      "symbol": "NOS/USDA",
+      "base_symbol": "NOS",
+      "base_address": "0x281726f2a3c90982f409794bf167baeccbe1372e",
+      "price_usd": null,
+      "liquidity_usd": 2446.6276551552824,
+      "volume24h_usd": 0.0,
+      "market_cap_usd": null,
+      "fdv_usd": null,
+      "price_change_24h_pct": null,
+      "url": "https://info.xswap.com/pair/0xef04088e2ae1b9ef26ba895f3ec0a8f81d88beac",
+      "pair_created_at": "1769560213",
+      "txns_24h": 0.0,
+      "volume_all_time_usd": 0.0,
+      "tx_count_all_time": "106",
+      "risk": {
+        "token": {
+          "token": "0x281726f2a3c90982f409794bf167baeccbe1372e",
+          "symbol": "NOS",
+          "name": "NOS",
+          "decimals": 18,
+          "total_supply": 210000000000000000000000000,
+          "owner": "0xccc90fe81d9224114743e68f47cc2af622b2c465",
+          "risk_selectors": [
+            "MINTABLE",
+            "PAUSABLE",
+            "UNPAUSABLE"
+          ],
+          "findings": [
+            {
+              "code": "OWNER_NOT_RENOUNCED",
+              "severity": "warn",
+              "detail": "owner() returns 0xccc90fe81d9224114743e68f47cc2af622b2c465 \u2014 an owner can still change the contract"
+            },
+            {
+              "code": "MINTABLE",
+              "severity": "warn",
+              "detail": "mint(address,uint256) selector present in bytecode \u2014 supply can grow if the minter is live"
+            },
+            {
+              "code": "PAUSABLE",
+              "severity": "warn",
+              "detail": "pause() selector present in bytecode \u2014 transfers can be halted"
+            }
+          ]
+        },
+        "pair": {
+          "pair": "0xef04088e2ae1b9ef26ba895f3ec0a8f81d88beac",
+          "reserve0": 57044586105404399168948039,
+          "reserve1": 1223313827577641098370,
+          "lp_total_supply": 263628526529281348938432,
+          "lp_dead_balance": 0,
+          "lp_burned_pct": 0.0,
+          "sell_quote": null,
+          "findings": [
+            {
+              "code": "LP_NOT_BURNED",
+              "severity": "warn",
+              "detail": "only 0.00% of LP tokens are burned \u2014 LP can be pulled"
+            },
+            {
+              "code": "SELL_QUOTE_SKIPPED",
+              "severity": "info",
+              "detail": "no base price or decimals \u2014 sell quote skipped"
+            }
+          ]
+        },
+        "findings": [
+          {
+            "code": "OWNER_NOT_RENOUNCED",
+            "severity": "warn",
+            "detail": "owner() returns 0xccc90fe81d9224114743e68f47cc2af622b2c465 \u2014 an owner can still change the contract"
+          },
+          {
+            "code": "MINTABLE",
+            "severity": "warn",
+            "detail": "mint(address,uint256) selector present in bytecode \u2014 supply can grow if the minter is live"
+          },
+          {
+            "code": "PAUSABLE",
+            "severity": "warn",
+            "detail": "pause() selector present in bytecode \u2014 transfers can be halted"
+          },
+          {
+            "code": "LP_NOT_BURNED",
+            "severity": "warn",
+            "detail": "only 0.00% of LP tokens are burned \u2014 LP can be pulled"
+          },
+          {
+            "code": "SELL_QUOTE_SKIPPED",
+            "severity": "info",
+            "detail": "no base price or decimals \u2014 sell quote skipped"
+          }
+        ]
+      }
+    },
+    {
+      "score": 9.0,
+      "grade": "F",
+      "breakdown": {
+        "liquidity": {
+          "points": 0.0,
+          "max": 25,
+          "reason": "0 below lowest tier -> 0 pts"
+        },
+        "volume24h": {
+          "points": 0.0,
+          "max": 20,
+          "reason": "0 below lowest tier -> 0 pts"
+        },
+        "momentum": {
+          "points": 0.0,
+          "max": 15,
+          "reason": "no price-change data -> 0 pts"
+        },
+        "activity": {
+          "points": 0.0,
+          "max": 15,
+          "reason": "0 trades in 24h -> 0 pts"
+        },
+        "age": {
+          "points": 9,
+          "max": 10,
+          "reason": "pair age 346d -> 9 pts"
+        },
+        "market_cap": {
+          "points": 0.0,
+          "max": 15,
+          "reason": "no marketCap/FDV data -> 0 pts"
+        }
+      },
+      "risk_flags": [
+        "LOW_LIQUIDITY ($0 < $10k \u2014 easy to move / rug risk)",
+        "ZERO_VOLUME_24H (no trades with USD value in the last day)"
+      ],
+      "pair_address": "0xf37aa2ed2f2f8fe42e467bc6e9bcb7ec400ce466",
+      "dex": "xswap",
+      "chain": "abey",
+      "symbol": "st/WABEY",
+      "base_symbol": "st",
+      "base_address": "0x8e3bd5935cd84b1f3d79fa24d0f2ab27a6f87935",
+      "price_usd": null,
+      "liquidity_usd": 0.2365298740481666,
+      "volume24h_usd": 0.0,
+      "market_cap_usd": null,
+      "fdv_usd": null,
+      "price_change_24h_pct": null,
+      "url": "https://info.xswap.com/pair/0xf37aa2ed2f2f8fe42e467bc6e9bcb7ec400ce466",
+      "pair_created_at": "1766543287",
+      "txns_24h": 0.0,
+      "volume_all_time_usd": 0.0,
+      "tx_count_all_time": "10",
+      "risk": {
+        "token": {
+          "token": "0x8e3bd5935cd84b1f3d79fa24d0f2ab27a6f87935",
+          "symbol": "st",
+          "name": "st",
+          "decimals": 18,
+          "total_supply": 10000000000000000000000,
+          "owner": "0x90226ce6d70124422e1af181d4fc78722e4f21a2",
+          "risk_selectors": [
+            "MINTABLE",
+            "PAUSABLE",
+            "UNPAUSABLE"
+          ],
+          "findings": [
+            {
+              "code": "OWNER_NOT_RENOUNCED",
+              "severity": "warn",
+              "detail": "owner() returns 0x90226ce6d70124422e1af181d4fc78722e4f21a2 \u2014 an owner can still change the contract"
+            },
+            {
+              "code": "MINTABLE",
+              "severity": "warn",
+              "detail": "mint(address,uint256) selector present in bytecode \u2014 supply can grow if the minter is live"
+            },
+            {
+              "code": "PAUSABLE",
+              "severity": "warn",
+              "detail": "pause() selector present in bytecode \u2014 transfers can be halted"
+            }
+          ]
+        },
+        "pair": {
+          "pair": "0xf37aa2ed2f2f8fe42e467bc6e9bcb7ec400ce466",
+          "reserve0": 472725666353327349,
+          "reserve1": 463397025362060431574,
+          "lp_total_supply": 14800000000000001000,
+          "lp_dead_balance": 0,
+          "lp_burned_pct": 0.0,
+          "sell_quote": null,
+          "findings": [
+            {
+              "code": "LP_NOT_BURNED",
+              "severity": "warn",
+              "detail": "only 0.00% of LP tokens are burned \u2014 LP can be pulled"
+            },
+            {
+              "code": "SELL_QUOTE_SKIPPED",
+              "severity": "info",
+              "detail": "no base price or decimals \u2014 sell quote skipped"
+            }
+          ]
+        },
+        "findings": [
+          {
+            "code": "OWNER_NOT_RENOUNCED",
+            "severity": "warn",
+            "detail": "owner() returns 0x90226ce6d70124422e1af181d4fc78722e4f21a2 \u2014 an owner can still change the contract"
+          },
+          {
+            "code": "MINTABLE",
+            "severity": "warn",
+            "detail": "mint(address,uint256) selector present in bytecode \u2014 supply can grow if the minter is live"
+          },
+          {
+            "code": "PAUSABLE",
+            "severity": "warn",
+            "detail": "pause() selector present in bytecode \u2014 transfers can be halted"
+          },
+          {
+            "code": "LP_NOT_BURNED",
+            "severity": "warn",
+            "detail": "only 0.00% of LP tokens are burned \u2014 LP can be pulled"
+          },
+          {
+            "code": "SELL_QUOTE_SKIPPED",
+            "severity": "info",
+            "detail": "no base price or decimals \u2014 sell quote skipped"
+          }
+        ]
+      }
+    },
+    {
+      "score": 8.0,
+      "grade": "F",
+      "breakdown": {
+        "liquidity": {
+          "points": 0.0,
+          "max": 25,
+          "reason": "0 below lowest tier -> 0 pts"
+        },
+        "volume24h": {
+          "points": 0.0,
+          "max": 20,
+          "reason": "0 below lowest tier -> 0 pts"
+        },
+        "momentum": {
+          "points": 0.0,
+          "max": 15,
+          "reason": "no price-change data -> 0 pts"
+        },
+        "activity": {
+          "points": 0.0,
+          "max": 15,
+          "reason": "0 trades in 24h -> 0 pts"
+        },
+        "age": {
+          "points": 8,
+          "max": 10,
+          "reason": "pair age 80d -> 8 pts"
+        },
+        "market_cap": {
+          "points": 0.0,
+          "max": 15,
+          "reason": "no marketCap/FDV data -> 0 pts"
+        }
+      },
+      "risk_flags": [
+        "LOW_LIQUIDITY ($0 < $10k \u2014 easy to move / rug risk)",
+        "ZERO_VOLUME_24H (no trades with USD value in the last day)",
+        "DUPLICATE_SYMBOL (another token on XSwap shares the symbol 'ITW' \u2014 verify the contract address)"
+      ],
+      "pair_address": "0x765542bfe1a1ad02abcefebf22814e93c5fb4fb8",
+      "dex": "xswap",
+      "chain": "abey",
+      "symbol": "ITW/USDA",
+      "base_symbol": "ITW",
+      "base_address": "0x64f7e4b5b48654c45476adbc7800a78d3f577c8d",
+      "price_usd": null,
+      "liquidity_usd": 0.03358300346276527,
+      "volume24h_usd": 0.0,
+      "market_cap_usd": null,
+      "fdv_usd": null,
+      "price_change_24h_pct": null,
+      "url": "https://info.xswap.com/pair/0x765542bfe1a1ad02abcefebf22814e93c5fb4fb8",
+      "pair_created_at": "1789475286",
+      "txns_24h": 0.0,
+      "volume_all_time_usd": 0.0,
+      "tx_count_all_time": "2",
+      "risk": {
+        "token": {
+          "token": "0x64f7e4b5b48654c45476adbc7800a78d3f577c8d",
+          "symbol": "ITW",
+          "name": "InterWorld Token",
+          "decimals": 18,
+          "total_supply": 19427837767850994287379476,
+          "owner": "0x2829f082751b36c59ceaec5ca50ee6aa9feed134",
+          "risk_selectors": [],
+          "findings": [
+            {
+              "code": "OWNER_NOT_RENOUNCED",
+              "severity": "warn",
+              "detail": "owner() returns 0x2829f082751b36c59ceaec5ca50ee6aa9feed134 \u2014 an owner can still change the contract"
+            }
+          ]
+        },
+        "pair": {
+          "pair": "0x765542bfe1a1ad02abcefebf22814e93c5fb4fb8",
+          "reserve0": 350941478309255379,
+          "reserve1": 33583003462765273,
+          "lp_total_supply": 108401147631273305,
+          "lp_dead_balance": 0,
+          "lp_burned_pct": 0.0,
+          "sell_quote": null,
+          "findings": [
+            {
+              "code": "LP_NOT_BURNED",
+              "severity": "warn",
+              "detail": "only 0.00% of LP tokens are burned \u2014 LP can be pulled"
+            },
+            {
+              "code": "SELL_QUOTE_SKIPPED",
+              "severity": "info",
+              "detail": "no base price or decimals \u2014 sell quote skipped"
+            }
+          ]
+        },
+        "findings": [
+          {
+            "code": "OWNER_NOT_RENOUNCED",
+            "severity": "warn",
+            "detail": "owner() returns 0x2829f082751b36c59ceaec5ca50ee6aa9feed134 \u2014 an owner can still change the contract"
+          },
+          {
+            "code": "LP_NOT_BURNED",
+            "severity": "warn",
+            "detail": "only 0.00% of LP tokens are burned \u2014 LP can be pulled"
+          },
+          {
+            "code": "SELL_QUOTE_SKIPPED",
+            "severity": "info",
+            "detail": "no base price or decimals \u2014 sell quote skipped"
+          }
+        ]
+      }
+    },
+    {
+      "score": 6.0,
+      "grade": "F",
+      "breakdown": {
+        "liquidity": {
+          "points": 0.0,
+          "max": 25,
+          "reason": "2 below lowest tier -> 0 pts"
+        },
+        "volume24h": {
+          "points": 0.0,
+          "max": 20,
+          "reason": "0 below lowest tier -> 0 pts"
+        },
+        "momentum": {
+          "points": 0.0,
+          "max": 15,
+          "reason": "no price-change data -> 0 pts"
+        },
+        "activity": {
+          "points": 0.0,
+          "max": 15,
+          "reason": "0 trades in 24h -> 0 pts"
+        },
+        "age": {
+          "points": 6,
+          "max": 10,
+          "reason": "pair age 28d -> 6 pts"
+        },
+        "market_cap": {
+          "points": 0.0,
+          "max": 15,
+          "reason": "no marketCap/FDV data -> 0 pts"
+        }
+      },
+      "risk_flags": [
+        "LOW_LIQUIDITY ($2 < $10k \u2014 easy to move / rug risk)",
+        "ZERO_VOLUME_24H (no trades with USD value in the last day)",
+        "DUPLICATE_SYMBOL (another token on XSwap shares the symbol 'XT' \u2014 verify the contract address)"
+      ],
+      "pair_address": "0xd5862461748654b71df89d13cf83c564e29cb296",
+      "dex": "xswap",
+      "chain": "abey",
+      "symbol": "XT/WABEY",
+      "base_symbol": "XT",
+      "base_address": "0x5ab4495355297293389091835551a6ce6d575a61",
+      "price_usd": null,
+      "liquidity_usd": 2.09000108231379,
+      "volume24h_usd": 0.0,
+      "market_cap_usd": null,
+      "fdv_usd": null,
+      "price_change_24h_pct": null,
+      "url": "https://info.xswap.com/pair/0xd5862461748654b71df89d13cf83c564e29cb296",
+      "pair_created_at": "1794021398",
+      "txns_24h": 0.0,
+      "volume_all_time_usd": 0.0,
+      "tx_count_all_time": "4",
+      "risk": {
+        "token": {
+          "token": "0x5ab4495355297293389091835551a6ce6d575a61",
+          "symbol": "XT",
+          "name": "XTToken",
+          "decimals": 18,
+          "total_supply": 690581741637681713312119661,
+          "owner": "0x3ea8ad701e9449b82f0910252edf6acfdc3b0ab7",
+          "risk_selectors": [
+            "MINTABLE"
+          ],
+          "findings": [
+            {
+              "code": "OWNER_NOT_RENOUNCED",
+              "severity": "warn",
+              "detail": "owner() returns 0x3ea8ad701e9449b82f0910252edf6acfdc3b0ab7 \u2014 an owner can still change the contract"
+            },
+            {
+              "code": "MINTABLE",
+              "severity": "warn",
+              "detail": "mint(address,uint256) selector present in bytecode \u2014 supply can grow if the minter is live"
+            }
+          ]
+        },
+        "pair": {
+          "pair": "0xd5862461748654b71df89d13cf83c564e29cb296",
+          "reserve0": 53842722813869331809433455,
+          "reserve1": 28432767720622582888,
+          "lp_total_supply": 39035885625439743851538,
+          "lp_dead_balance": 0,
+          "lp_burned_pct": 0.0,
+          "sell_quote": null,
+          "findings": [
+            {
+              "code": "LP_NOT_BURNED",
+              "severity": "warn",
+              "detail": "only 0.00% of LP tokens are burned \u2014 LP can be pulled"
+            },
+            {
+              "code": "SELL_QUOTE_SKIPPED",
+              "severity": "info",
+              "detail": "no base price or decimals \u2014 sell quote skipped"
+            }
+          ]
+        },
+        "findings": [
+          {
+            "code": "OWNER_NOT_RENOUNCED",
+            "severity": "warn",
+            "detail": "owner() returns 0x3ea8ad701e9449b82f0910252edf6acfdc3b0ab7 \u2014 an owner can still change the contract"
+          },
+          {
+            "code": "MINTABLE",
+            "severity": "warn",
+            "detail": "mint(address,uint256) selector present in bytecode \u2014 supply can grow if the minter is live"
+          },
+          {
+            "code": "LP_NOT_BURNED",
+            "severity": "warn",
+            "detail": "only 0.00% of LP tokens are burned \u2014 LP can be pulled"
+          },
+          {
+            "code": "SELL_QUOTE_SKIPPED",
+            "severity": "info",
+            "detail": "no base price or decimals \u2014 sell quote skipped"
+          }
+        ]
+      }
+    }
+  ]
+}

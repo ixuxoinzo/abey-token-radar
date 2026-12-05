@@ -66,14 +66,14 @@ From `src/risk.py`, all read-only `eth_call` against the public RPC:
 ## Calibration note
 
 Thresholds are tuned for ABEYCHAIN, a tiny chain: whole-DEX TVL is
-~$192k and the best pair does ~$3.8k/day (Dec 2026). The Avalanche
+~$192k and the best pair does ~$2.0k/day (Dec 2026). The Avalanche
 thresholds ($1M liquidity = full marks) would score every Abey pair F,
 so the tiers are re-tuned down by roughly 10x. Re-tune if the chain grows.
 
 ## Worked example (real data)
 
-WABEY/USDA (0xb67019…), 5 Dec 2026: liquidity $104,953 → 25 pts;
-volume24h $3,886 → 13; h24 +1.6% flat → 11; 82 txns → 11; pair age
-340d → 9; mcap ~$54k (on-chain WABEY supply × price) → 9.
-**Total = 78 → grade B.** (Run `python3 radar.py check
+WABEY/USDA (0xb67019…), 5 Dec 2026: liquidity $104,666 → 25 pts;
+volume24h $1,958 → 13; h24 +0.9% flat → 11; 36 txns → 9; pair age
+341d → 9; mcap ~$54k (on-chain WABEY supply × price) → 9.
+**Total = 76 → grade B.** (Run `python3 radar.py check
 0x820db320777A35f3b3FfF4Fc5B83aC36FD75A625` to reproduce the WABEY side.)
