@@ -190,8 +190,8 @@ Read-only `eth_call` against the public RPC — no wallet, no funds:
 ## Grant
 
 Built for the Abey Foundation Grants Program (rolling, milestone-based).
-Application draft (no personal data filled in — placeholders marked
-`[ISI MANUAL]`): [`GRANT-DRAFT.md`](GRANT-DRAFT.md).
+Application draft (applicant details filled in, not yet submitted):
+[`GRANT-DRAFT.md`](GRANT-DRAFT.md).
 
 ## License
 

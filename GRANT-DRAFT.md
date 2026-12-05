@@ -1,18 +1,18 @@
 # Abey Foundation Grant — Application Draft
 
-> DRAFT — not submitted. Personal data is intentionally left blank.
-> Fill every `[ISI MANUAL]` field by hand before submitting.
+> DRAFT — not submitted. Personal data filled in by the applicant
+> (5 Dec 2026, on his instruction). Review before submitting.
 > Do NOT submit this file as-is.
 
 ## Applicant
 
-- Name: `[ISI MANUAL]`
-- Email: `[ISI MANUAL]`
-- Website / GitHub: `[ISI MANUAL]` (project repo:
-  `https://github.com/ixuxoinzo/abey-token-radar` — goes live with first push)
-- Wallet (ABEY/EVM, for disbursement): `[ISI MANUAL]`
-- X / Twitter: `[ISI MANUAL]`
-- Telegram / Discord: `[ISI MANUAL]`
+- Name: `Rike Aji Pangestu`
+- Email: `rikeajipangestu2@gmail.com`
+- Website / GitHub: `https://github.com/ixuxoinzo` (project repo:
+  `https://github.com/ixuxoinzo/abey-token-radar`)
+- Wallet (ABEY/EVM, for disbursement): `0x8d9CeAc91EF6D948ff220b22780B7fF268add6b8`
+- X / Twitter: `@rikeajipangestu`
+- Telegram / Discord: `Telegram @kopijaga / Discord ixuxoinzo`
 
 ## Project
 
@@ -29,7 +29,7 @@ the XSwap app itself. A user cannot answer basic questions — "what is
 the TVL?", "which pair is actually trading?", "is this token's owner
 still live?" — without digging through a block explorer. That is why
 the ecosystem looks dead even when it is not: on 5 Dec 2026 XSwap had
-$192k TVL and $3.9k daily volume, but no public page showed it.
+~$191k TVL and ~$2.1k daily volume, but no public page showed it.
 
 ## Solution
 
@@ -44,8 +44,11 @@ A free, open-source, no-API-key tool that:
 3. Runs on-chain risk checks: token owner, mint/pause/blacklist
    selectors in bytecode, LP burn share, and a $100 sell quote against
    live reserves (router-free constant-product math).
-4. Publishes a self-contained dashboard (no external JS/CSS) that opens
-   from disk or GitHub Pages.
+4. Publishes the data as a live website: a Node.js server
+   (`server.js`, zero dependencies) renders CoinGecko-style market
+   pages from live subgraph + RPC data on every request, and a
+   self-contained static dashboard (`dashboard.html`) is also in
+   the repo.
 
 Real findings from the live build: XT's owner is still live and the
 token is mintable + pausable; XT and ITW each exist twice on XSwap
@@ -61,7 +64,10 @@ Abey RPC (eth_call, free) ──────┘                                 
                                                                          └─> dashboard.py ─> dashboard.html
 ```
 
-- Python 3, stdlib + `requests` only. No wallet, no funds, no keys.
+- Python 3 CLI (`radar.py scan / check / dashboard`), stdlib +
+  `requests` only — plus a Node.js app (`server.js` + `lib/`, zero
+  dependencies) that serves the same scoring live. No wallet, no
+  funds, no keys.
 - `radar.py scan` — full scan (~25s). `radar.py check <token>` —
   per-token report. `radar.py dashboard` — static dashboard.
 - Tests: 25/25 passing (19 unit + 6 live against RPC/subgraph).
@@ -109,7 +115,7 @@ No funds are requested for infrastructure: the RPC, subgraph, hosting
 
 ## Team
 
-- `[ISI MANUAL]` — solo developer. Prior work: AVAX Token Radar
+- `Rike Aji Pangestu` — solo developer. Prior work: AVAX Token Radar
   (Avalanche Team1 Mini Grant, submitted 30 Nov 2026; same scoring
   pattern, re-tuned for Abey), x402-guard, agent-identity-kit.
   Repos: `https://github.com/ixuxoinzo`.
@@ -121,8 +127,8 @@ All code is MIT-licensed and public. No part is closed-source.
 ## Links
 
 - Repo: `https://github.com/ixuxoinzo/abey-token-radar`
-  (live after first push; local build verified 5 Dec 2026)
-- Live demo: `dashboard.html` in the repo (GitHub Pages URL to be added
-  after Pages is enabled)
+- Live demo: `https://ixuxoinzo.github.io/abey-token-radar/`
+  (static build) — the Node.js app in the repo (`npm start`)
+  serves the same data live
 - XSwap subgraph: `https://graph.abeychain.com/subgraphs/name/xswapv20`
 - Abey RPC: `https://rpc.abeychain.com` (chain 179)
