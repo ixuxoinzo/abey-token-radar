@@ -51,10 +51,16 @@ secrets. Any of these works; pick one and set the start command to
   after sleep takes ~10s while the scan runs).
 - **Railway** — New Project → deploy from GitHub → it detects Node
   and runs `npm start`; `PORT` is provided automatically.
-- **Vercel** — needs a tiny adapter (Vercel serves serverless
-  functions, not a long-running `http` server): either wrap
-  `server.js` in `api/index.js`, or deploy the static export instead.
-  Prefer Render/Railway for zero changes.
+- **Vercel** — ready: `api/index.js` is a zero-dependency Serverless
+  Function that reuses the same handler as `server.js`, and `vercel.json`
+  routes every path to it. Import this repo in Vercel (Hobby, no card),
+  no build step, no env vars (`PORT` is automatic). Cold-start note:
+  a full live scan takes ~9s but a Hobby function is limited to 10s,
+  so the first hit serves the bundled last-good scan immediately
+  (with a truthful "Live data is refreshing" banner + timestamp) and
+  refreshes in the background; later hits serve live data from the
+  60s cache. It never answers with an error page or a fake timestamp.
+  Prefer Vercel for zero changes.
 - **Fly.io / VPS** — `npm start` behind any reverse proxy; set
   `PORT` and keep the process alive with systemd/pm2.
 
