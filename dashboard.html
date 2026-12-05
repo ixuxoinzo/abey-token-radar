@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abey Analytics &amp; Token Radar — XSwap (chain 179)</title>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;background:#0f1115;color:#e8eaf0}
+header{padding:28px 20px 8px;max-width:1100px;margin:auto}
+h1{margin:0 0 4px;font-size:26px}h2{margin:28px 0 8px;font-size:18px}
+p.sub{color:#9aa3b2;margin:4px 0 0}
+main{max-width:1100px;margin:auto;padding:0 20px 40px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:20px 0}
+.card{background:#1a1e27;border:1px solid #2a2f3a;border-radius:10px;padding:14px}
+.card b{font-size:22px;display:block}.card span{color:#9aa3b2;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#1a1e27;border-radius:10px;overflow:hidden;font-size:14px}
+th,td{padding:9px 10px;text-align:left;border-bottom:1px solid #2a2f3a;vertical-align:top}
+th{color:#9aa3b2;font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+tr.detail td{background:#14171d;color:#b9c0cc}
+.grade-a{color:#4ade80}.grade-b{color:#a3e635}.grade-c{color:#facc15}.grade-d{color:#fb923c}.grade-f{color:#f87171}
+small{color:#9aa3b2}footer{color:#9aa3b2;font-size:13px;line-height:1.6}
+a{color:#7dd3fc}code{background:#22262f;padding:1px 5px;border-radius:4px}
+</style>
+</head>
+<body>
+<header>
+<h1>Abey Analytics &amp; Token Radar</h1>
+<p class="sub">XSwap DEX on ABEYCHAIN (chain 179) — live data from the XSwap subgraph
++ the public Abey RPC. Generated 2026-12-04T21:22:49Z (block 35306969).</p>
+</header>
+<main>
+<div class="cards">
+<div class="card"><b>$192,245</b><span>Total value locked (XSwap)</span></div>
+<div class="card"><b>$3,886</b><span>Volume, last 24h</span></div>
+<div class="card"><b>9</b><span>Pairs</span></div>
+<div class="card"><b>9</b><span>Tokens</span></div>
+<div class="card"><b>$2.33M</b><span>Total volume (all time)</span></div>
+<div class="card"><b>$5,816</b><span>Volume, previous day</span></div>
+</div>
+
+<h2>Ranked pairs</h2>
+<table>
+<tr><th>#</th><th>Pair</th><th>Score</th><th>Liquidity</th><th>Vol 24h</th><th>Txns 24h</th><th>Price 24h</th><th>Mkt cap</th><th>Risk flags</th></tr>
+<tr><td>1</td><td><b>WABEY/USDA</b><br><small>0xb67019688de7fe7d3b14f868b6b50ef09c2c93bc</small></td><td class='grade-b'><b>78.0</b> B</td><td>$104,953</td><td>$3,886</td><td>82</td><td>+1.6%</td><td>$54,234</td><td><small>—</small></td></tr><tr class='detail'><td></td><td colspan='8'><small>liquidity: 25.0/25 — 104,953 &gt;= 100,000 -&gt; 25 pts<br>volume24h: 13/20 — 3,886 &gt;= 1,000 -&gt; 13 pts<br>momentum: 11.0/15 — h24 +1.6% flat/stable -&gt; 11 pts<br>activity: 11/15 — 82 &gt;= 50 -&gt; 11 pts<br>age: 9/10 — pair age 340d -&gt; 9 pts<br>market_cap: 9.0/15 — mcap $54,234 (small-cap, early) -&gt; 9 pts<br>[INFO] OWNER_UNKNOWN_OR_RENOUNCED: owner() call reverted or returned the zero address — no active owner detected<br>[WARN] LP_NOT_BURNED: only 0.00% of LP tokens are burned — LP can be pulled<br>[INFO] SELL_QUOTE_OK: selling $100 moves the price 0.5% (quote assumes no transfer tax)</small></td></tr><tr><td>2</td><td><b>ITW/USDA</b><br><small>0x59a7e496e30b35b39f2b4d7eb88c131f15944c8c</small></td><td class='grade-c'><b>60.0</b> C</td><td>$39,527</td><td>$0.00</td><td>44</td><td>-1.1%</td><td>$1.21M</td><td><small>ZERO_VOLUME_24H (no trades with USD value in the last day)<br>DUPLICATE_SYMBOL (another token on XSwap shares the symbol &#x27;ITW&#x27; — verify the contract address)</small></td></tr><tr class='detail'><td></td><td colspan='8'><small>liquidity: 16/25 — 39,527 &gt;= 25,000 -&gt; 16 pts<br>volume24h: 0.0/20 — 0 below lowest tier -&gt; 0 pts<br>momentum: 11.0/15 — h24 -1.1% flat/stable -&gt; 11 pts<br>activity: 9/15 — 44 &gt;= 20 -&gt; 9 pts<br>age: 9/10 — pair age 311d -&gt; 9 pts<br>market_cap: 15.0/15 — mcap $1,207,237 (sweet spot $100k–$10M) -&gt; 15 pts<br>[WARN] OWNER_NOT_RENOUNCED: owner() returns 0x926d9de2bb36e287be4864ba886d441e99098c76 — an owner can still change the contract<br>[WARN] MINTABLE: mint(address,uint256) selector present in bytecode — supply can grow if the minter is live<br>[WARN] PAUSABLE: pause() selector present in bytecode — transfers can be halted<br>[WARN] LP_NOT_BURNED: only 0.00% of LP tokens are burned — LP can be pulled<br>[INFO] SELL_QUOTE_OK: selling $100 moves the price 0.8% (quote assumes no transfer tax)</small></td></tr><tr><td>3</td><td><b>XT/USDA</b><br><small>0xa8e12d7be525cdfb9af01d19febc7cd4e85dd448</small></td><td class='grade-c'><b>54.0</b> C</td><td>$41,751</td><td>$0.00</td><td>34</td><td>+0.1%</td><td>$83,352</td><td><small>ZERO_VOLUME_24H (no trades with USD value in the last day)<br>DUPLICATE_SYMBOL (another token on XSwap shares the symbol &#x27;XT&#x27; — verify the contract address)</small></td></tr><tr class='detail'><td></td><td colspan='8'><small>liquidity: 16/25 — 41,751 &gt;= 25,000 -&gt; 16 pts<br>volume24h: 0.0/20 — 0 below lowest tier -&gt; 0 pts<br>momentum: 11.0/15 — h24 +0.1% flat/stable -&gt; 11 pts<br>activity: 9/15 — 34 &gt;= 20 -&gt; 9 pts<br>age: 9/10 — pair age 310d -&gt; 9 pts<br>market_cap: 9.0/15 — mcap $83,352 (small-cap, early) -&gt; 9 pts<br>[WARN] OWNER_NOT_RENOUNCED: owner() returns 0x73a56f58cb7db5bde277c75c8b82d4ba9bb5e82c — an owner can still change the contract<br>[WARN] MINTABLE: mint(address,uint256) selector present in bytecode — supply can grow if the minter is live<br>[WARN] PAUSABLE: pause() selector present in bytecode — transfers can be halted<br>[WARN] LP_NOT_BURNED: only 0.00% of LP tokens are burned — LP can be pulled<br>[INFO] SELL_QUOTE_OK: selling $100 moves the price 0.8% (quote assumes no transfer tax)</small></td></tr><tr><td>4</td><td><b>ITW/WABEY</b><br><small>0xa9c2aab76ed8f92db5dccab2dac96ff631e33660</small></td><td class='grade-f'><b>34.0</b> F</td><td>$0.00</td><td>$0.00</td><td>0</td><td>-1.1%</td><td>$1.21M</td><td><small>LOW_LIQUIDITY ($0 &lt; $10k — easy to move / rug risk)<br>ZERO_VOLUME_24H (no trades with USD value in the last day)<br>DUPLICATE_SYMBOL (another token on XSwap shares the symbol &#x27;ITW&#x27; — verify the contract address)</small></td></tr><tr class='detail'><td></td><td colspan='8'><small>liquidity: 0.0/25 — 0 below lowest tier -&gt; 0 pts<br>volume24h: 0.0/20 — 0 below lowest tier -&gt; 0 pts<br>momentum: 11.0/15 — h24 -1.1% flat/stable -&gt; 11 pts<br>activity: 0.0/15 — 0 trades in 24h -&gt; 0 pts<br>age: 8/10 — pair age 160d -&gt; 8 pts<br>market_cap: 15.0/15 — mcap $1,207,237 (sweet spot $100k–$10M) -&gt; 15 pts<br>[WARN] OWNER_NOT_RENOUNCED: owner() returns 0x926d9de2bb36e287be4864ba886d441e99098c76 — an owner can still change the contract<br>[WARN] MINTABLE: mint(address,uint256) selector present in bytecode — supply can grow if the minter is live<br>[WARN] PAUSABLE: pause() selector present in bytecode — transfers can be halted<br>[WARN] LP_NOT_BURNED: only 0.00% of LP tokens are burned — LP can be pulled<br>[HIGH] SELL_IMPACT_HIGH: selling $100 moves the price 100.0% — thin exit</small></td></tr><tr><td>5</td><td><b>VOXL/WABEY</b><br><small>0xaab94c5e6c856f0d6cb08712ab27b2f37bad0bfa</small></td><td class='grade-f'><b>19.0</b> F</td><td>$3,452</td><td>$0.00</td><td>0</td><td>—</td><td>$2,657</td><td><small>LOW_LIQUIDITY ($3,452 &lt; $10k — easy to move / rug risk)<br>ZERO_VOLUME_24H (no trades with USD value in the last day)</small></td></tr><tr class='detail'><td></td><td colspan='8'><small>liquidity: 6/25 — 3,452 &gt;= 2,500 -&gt; 6 pts<br>volume24h: 0.0/20 — 0 below lowest tier -&gt; 0 pts<br>momentum: 0.0/15 — no price-change data -&gt; 0 pts<br>activity: 0.0/15 — 0 trades in 24h -&gt; 0 pts<br>age: 9/10 — pair age 187d -&gt; 9 pts<br>market_cap: 4.0/15 — mcap $2,657 (micro-cap (&lt;$10k), fragile) -&gt; 4 pts<br>[INFO] OWNER_UNKNOWN_OR_RENOUNCED: owner() call reverted or returned the zero address — no active owner detected<br>[WARN] LP_NOT_BURNED: only 0.00% of LP tokens are burned — LP can be pulled<br>[INFO] SELL_QUOTE_OK: selling $100 moves the price 5.7% (quote assumes no transfer tax)</small></td></tr><tr><td>6</td><td><b>NOS/USDA</b><br><small>0xef04088e2ae1b9ef26ba895f3ec0a8f81d88beac</small></td><td class='grade-f'><b>12.0</b> F</td><td>$2,447</td><td>$0.00</td><td>0</td><td>—</td><td>—</td><td><small>LOW_LIQUIDITY ($2,447 &lt; $10k — easy to move / rug risk)<br>ZERO_VOLUME_24H (no trades with USD value in the last day)</small></td></tr><tr class='detail'><td></td><td colspan='8'><small>liquidity: 3/25 — 2,447 &gt;= 500 -&gt; 3 pts<br>volume24h: 0.0/20 — 0 below lowest tier -&gt; 0 pts<br>momentum: 0.0/15 — no price-change data -&gt; 0 pts<br>activity: 0.0/15 — 0 trades in 24h -&gt; 0 pts<br>age: 9/10 — pair age 310d -&gt; 9 pts<br>market_cap: 0.0/15 — no marketCap/FDV data -&gt; 0 pts<br>[WARN] OWNER_NOT_RENOUNCED: owner() returns 0xccc90fe81d9224114743e68f47cc2af622b2c465 — an owner can still change the contract<br>[WARN] MINTABLE: mint(address,uint256) selector present in bytecode — supply can grow if the minter is live<br>[WARN] PAUSABLE: pause() selector present in bytecode — transfers can be halted<br>[WARN] LP_NOT_BURNED: only 0.00% of LP tokens are burned — LP can be pulled<br>[INFO] SELL_QUOTE_SKIPPED: no base price or decimals — sell quote skipped</small></td></tr><tr><td>7</td><td><b>st/WABEY</b><br><small>0xf37aa2ed2f2f8fe42e467bc6e9bcb7ec400ce466</small></td><td class='grade-f'><b>9.0</b> F</td><td>$0.24</td><td>$0.00</td><td>0</td><td>—</td><td>—</td><td><small>LOW_LIQUIDITY ($0 &lt; $10k — easy to move / rug risk)<br>ZERO_VOLUME_24H (no trades with USD value in the last day)</small></td></tr><tr class='detail'><td></td><td colspan='8'><small>liquidity: 0.0/25 — 0 below lowest tier -&gt; 0 pts<br>volume24h: 0.0/20 — 0 below lowest tier -&gt; 0 pts<br>momentum: 0.0/15 — no price-change data -&gt; 0 pts<br>activity: 0.0/15 — 0 trades in 24h -&gt; 0 pts<br>age: 9/10 — pair age 345d -&gt; 9 pts<br>market_cap: 0.0/15 — no marketCap/FDV data -&gt; 0 pts<br>[WARN] OWNER_NOT_RENOUNCED: owner() returns 0x90226ce6d70124422e1af181d4fc78722e4f21a2 — an owner can still change the contract<br>[WARN] MINTABLE: mint(address,uint256) selector present in bytecode — supply can grow if the minter is live<br>[WARN] PAUSABLE: pause() selector present in bytecode — transfers can be halted<br>[WARN] LP_NOT_BURNED: only 0.00% of LP tokens are burned — LP can be pulled<br>[INFO] SELL_QUOTE_SKIPPED: no base price or decimals — sell quote skipped</small></td></tr><tr><td>8</td><td><b>ITW/USDA</b><br><small>0x765542bfe1a1ad02abcefebf22814e93c5fb4fb8</small></td><td class='grade-f'><b>8.0</b> F</td><td>$0.03</td><td>$0.00</td><td>0</td><td>—</td><td>—</td><td><small>LOW_LIQUIDITY ($0 &lt; $10k — easy to move / rug risk)<br>ZERO_VOLUME_24H (no trades with USD value in the last day)<br>DUPLICATE_SYMBOL (another token on XSwap shares the symbol &#x27;ITW&#x27; — verify the contract address)</small></td></tr><tr class='detail'><td></td><td colspan='8'><small>liquidity: 0.0/25 — 0 below lowest tier -&gt; 0 pts<br>volume24h: 0.0/20 — 0 below lowest tier -&gt; 0 pts<br>momentum: 0.0/15 — no price-change data -&gt; 0 pts<br>activity: 0.0/15 — 0 trades in 24h -&gt; 0 pts<br>age: 8/10 — pair age 80d -&gt; 8 pts<br>market_cap: 0.0/15 — no marketCap/FDV data -&gt; 0 pts<br>[WARN] OWNER_NOT_RENOUNCED: owner() returns 0x2829f082751b36c59ceaec5ca50ee6aa9feed134 — an owner can still change the contract<br>[WARN] LP_NOT_BURNED: only 0.00% of LP tokens are burned — LP can be pulled<br>[INFO] SELL_QUOTE_SKIPPED: no base price or decimals — sell quote skipped</small></td></tr><tr><td>9</td><td><b>XT/WABEY</b><br><small>0xd5862461748654b71df89d13cf83c564e29cb296</small></td><td class='grade-f'><b>6.0</b> F</td><td>$2.09</td><td>$0.00</td><td>0</td><td>—</td><td>—</td><td><small>LOW_LIQUIDITY ($2 &lt; $10k — easy to move / rug risk)<br>ZERO_VOLUME_24H (no trades with USD value in the last day)<br>DUPLICATE_SYMBOL (another token on XSwap shares the symbol &#x27;XT&#x27; — verify the contract address)</small></td></tr><tr class='detail'><td></td><td colspan='8'><small>liquidity: 0.0/25 — 2 below lowest tier -&gt; 0 pts<br>volume24h: 0.0/20 — 0 below lowest tier -&gt; 0 pts<br>momentum: 0.0/15 — no price-change data -&gt; 0 pts<br>activity: 0.0/15 — 0 trades in 24h -&gt; 0 pts<br>age: 6/10 — pair age 27d -&gt; 6 pts<br>market_cap: 0.0/15 — no marketCap/FDV data -&gt; 0 pts<br>[WARN] OWNER_NOT_RENOUNCED: owner() returns 0x3ea8ad701e9449b82f0910252edf6acfdc3b0ab7 — an owner can still change the contract<br>[WARN] MINTABLE: mint(address,uint256) selector present in bytecode — supply can grow if the minter is live<br>[WARN] LP_NOT_BURNED: only 0.00% of LP tokens are burned — LP can be pulled<br>[INFO] SELL_QUOTE_SKIPPED: no base price or decimals — sell quote skipped</small></td></tr>
+</table>
+
+<h2>Top tokens by volume</h2>
+<table>
+<tr><th>Token</th><th>Price</th><th>Price 24h</th><th>Volume (all time)</th><th>Txns</th></tr>
+<tr><td><b>USDA</b><br><small>0x8191ddf513efa5817d637ec53327e60e75d022e4</small></td><td>$1.00</td><td>+0.0%</td><td>$2.31M</td><td>62308</td></tr><tr><td><b>WABEY</b><br><small>0x820db320777a35f3b3fff4fc5b83ac36fd75a625</small></td><td>$0.04</td><td>+1.6%</td><td>$2.08M</td><td>49546</td></tr><tr><td><b>ITW</b><br><small>0xf790b616b06ca664d8a6a91d3d1da6dbea0265ed</small></td><td>$0.27</td><td>-1.1%</td><td>$237,370</td><td>17554</td></tr><tr><td><b>VOXL</b><br><small>0xb8a698729ad7c5a302e9926e3e0b55febe95e9fa</small></td><td>$0.00</td><td>—</td><td>$16,015</td><td>9759</td></tr><tr><td><b>XT</b><br><small>0x7dac40b8513774baa9256ef8f62bd79bb4567904</small></td><td>$0.00</td><td>+0.1%</td><td>$8,989</td><td>4877</td></tr>
+</table>
+
+<h2>How to read this</h2>
+<footer>
+<p>Score 0–100, six factors: liquidity 25, volume 24h 20, momentum 15,
+activity 15, pair age 10, market cap 15. Grades: A 80–100, B 65–79,
+C 50–64, D 35–49, F 0–34. A missing field scores 0 for that factor —
+nothing is estimated. Risk flags are informational and do not change
+the score. Full methodology: <code>src/SCORE.md</code>.</p>
+<p>On-chain cross-check: factory <code>allPairsLength()</code> =
+9 pairs, subgraph pair count =
+9, pair sets match: <b>yes</b>.
+Factory: <code>0x3c59d77536B00e753c81A710b395ba581Bc953e9</code>.</p>
+<p>Limitations, stated plainly: the XSwap router address was not found
+(see README), so sell quotes use constant-product math from live
+reserves and assume no transfer tax. Holder concentration is not
+computed (needs a full-history log scan); check holders on
+<a href="https://abeyscan.com">abeyscan.com</a>. DexScreener does not
+index Abey. The subgraph's <code>tokens.totalSupply</code> is unreliable,
+so market cap uses on-chain totalSupply instead.</p>
+<p>Scores are a research aid, not investment advice. Data sources:
+XSwap subgraph <code>graph.abeychain.com/subgraphs/name/xswapv20</code>
+and Abey RPC <code>rpc.abeychain.com</code> — both free, no keys.</p>
+</footer>
+</main>
+</body>
+</html>
